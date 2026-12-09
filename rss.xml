@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Разум природы</title>
+    <link>https://razum-prirody-factory.github.io/</link>
+    <description>Научно-популярные статьи проекта «Разум природы»</description>
+    <language>ru</language>
+    <atom:link rel="self" type="application/rss+xml" href="https://razum-prirody-factory.github.io/rss.xml" />
+  </channel>
+</rss>
