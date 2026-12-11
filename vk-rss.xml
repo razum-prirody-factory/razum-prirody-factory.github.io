@@ -6,5 +6,16 @@
     <description>Научно-популярные публикации проекта «Разум природы» для VK.</description>
     <language>ru</language>
     <atom:link href="https://razum-prirody-factory.github.io/vk-rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Почему снег скрипит под ногами?</title>
+      <link>https://razum-prirody-factory.github.io/snow-crunch-20261211.html</link>
+      <guid isPermaLink="false">rp-vk-rss-20261211-snow-crunch-01</guid>
+      <description><![CDATA[Когда мы наступаем на снег, ледяные кристаллы ломаются и трутся друг о друга. При сильном морозе снег обычно скрипит заметнее: кристаллы остаются твёрдыми, а жидкой воды между ними меньше. Около нуля снег чаще становится влажным, и характер звука меняется. Поэтому даже обычная зимняя прогулка позволяет услышать, как температура влияет на свойства льда.
+
+А вы замечали, как меняется звук снега в мороз и оттепель?
+
+#РазумПрироды #Наука #Зима]]></description>
+      <pubDate>Fri, 11 Dec 2026 17:14:26 GMT</pubDate>
+    </item>
   </channel>
 </rss>
